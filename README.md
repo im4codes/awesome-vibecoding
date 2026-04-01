@@ -152,6 +152,7 @@ Autonomous AI systems that handle end-to-end development tasks.
 | [**micro-agent**](https://github.com/BuilderIO/micro-agent) | CLI tool that writes and iteratively fixes code using TDD until tests pass |
 | [**Potpie**](https://github.com/potpie-ai/potpie) | Open-source AI agents for codebase debugging, testing, and code review |
 | [**RA.Aid**](https://github.com/ai-christianson/RA.Aid) | Autonomous dev agent combining research, planning, and multi-step code generation |
+| [**IM.codes**](https://github.com/im4codes/imcodes) | Mobile/web control layer for Claude Code, Codex, Gemini CLI, and other terminal-based coding agents, built for away-from-desk continuation with terminal access, file browsing, git views, localhost preview, notifications, scheduled tasks / cron jobs, and multi-agent workflows |
 
 ### MCP Servers & Tooling
 
